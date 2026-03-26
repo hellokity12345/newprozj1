@@ -1,0 +1,6 @@
+{
+  "version": 3,
+  "sources": [],
+  "sections": [
+    {"offset": {"line": 46, "column": 0}, "map": {"version":3,"sources":["file:///C:/Users/Huyhi/Downloads/bluetick2-main/form%20c%E1%BA%A3nh%20b%C3%A1o%20ki%E1%BB%83u%20blue%20t%C3%ADch/src/app/route.ts"],"sourcesContent":["import { NextResponse } from 'next/server';\n\nconst GET = async () => {\n    return new NextResponse(null, { status: 404 });\n};\n\nexport { GET };\n\n"],"names":[],"mappings":";;;;AAAA;;AAEA,MAAM,MAAM;IACR,OAAO,IAAI,gJAAY,CAAC,MAAM;QAAE,QAAQ;IAAI;AAChD","debugId":null}}]
+}

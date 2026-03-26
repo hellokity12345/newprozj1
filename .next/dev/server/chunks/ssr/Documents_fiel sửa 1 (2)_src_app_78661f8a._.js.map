@@ -1,0 +1,6 @@
+{
+  "version": 3,
+  "sources": [],
+  "sections": [
+    {"offset": {"line": 7, "column": 0}, "map": {"version":3,"sources":["file:///C:/Users/Huyhi/Documents/fiel%20s%E1%BB%ADa%201%20%282%29/src/app/opengraph-image.jpg.mjs%20%28structured%20image%20object%29"],"sourcesContent":["import src from \"IMAGE\";\nexport default { src, width: 1280, height: 720 }\n"],"names":[],"mappings":";;;;AAAA;;uCACe;IAAE,KAAA,iMAAG;IAAE,OAAO;IAAM,QAAQ;AAAI","debugId":null}}]
+}

@@ -1,0 +1,19 @@
+[00:00:02.388] Server  LOG      ✓ Ready in 1668ms
+[00:00:05.753] Server  LOG      ○ Compiling /contact/[slug] ...
+[00:00:07.149] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:00:07.164] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:00:08.271] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:00:08.361] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:00:08.361] Browser WARN    Image with src "/_next/static/media/Meta-Verified-Business-Expansion_Header.7f46a0ac.png" was detected as the Largest Contentful Paint (LCP). Please add the `loading="eager"` property if this image is above the fold.
+Read more: https://nextjs.org/docs/app/api-reference/components/image#loading
+[00:00:12.015] Server  LOG      ✓ Compiled in 67ms
+[00:00:23.055] Server  LOG      ✓ Compiled in 69ms
+[00:00:27.757] Server  LOG      ✓ Compiled in 63ms
+[00:00:36.009] Server  LOG      ✓ Compiled in 68ms
+[00:00:38.050] Server  LOG      ✓ Compiled in 81ms
+[00:01:26.791] Browser WARN    Image with src "/_next/static/media/Meta-Verified-Business-Expansion_Header.7f46a0ac.png" was detected as the Largest Contentful Paint (LCP). Please add the `loading="eager"` property if this image is above the fold.
+Read more: https://nextjs.org/docs/app/api-reference/components/image#loading
+[00:01:35.976] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:27:45.323] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:28:18.972] Server  LOG      ✓ Compiled in 86ms
+[00:29:13.647] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold

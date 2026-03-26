@@ -1,0 +1,1009 @@
+(globalThis.TURBOPACK || (globalThis.TURBOPACK = [])).push([typeof document === "object" ? document.currentScript : undefined,
+"[project]/src/assets/images/meta-ai-image.png (static in ecmascript, tag client)", ((__turbopack_context__) => {
+
+__turbopack_context__.v("/_next/static/media/meta-ai-image.e66c07b6.png");}),
+"[project]/src/assets/images/meta-ai-image.png.mjs { IMAGE => \"[project]/src/assets/images/meta-ai-image.png (static in ecmascript, tag client)\" } [app-client] (structured image object with data url, ecmascript)", ((__turbopack_context__) => {
+"use strict";
+
+__turbopack_context__.s([
+    "default",
+    ()=>__TURBOPACK__default__export__
+]);
+var __TURBOPACK__imported__module__$5b$project$5d2f$src$2f$assets$2f$images$2f$meta$2d$ai$2d$image$2e$png__$28$static__in__ecmascript$2c$__tag__client$29$__ = __turbopack_context__.i("[project]/src/assets/images/meta-ai-image.png (static in ecmascript, tag client)");
+;
+const __TURBOPACK__default__export__ = {
+    src: __TURBOPACK__imported__module__$5b$project$5d2f$src$2f$assets$2f$images$2f$meta$2d$ai$2d$image$2e$png__$28$static__in__ecmascript$2c$__tag__client$29$__["default"],
+    width: 60,
+    height: 60,
+    blurWidth: 8,
+    blurHeight: 8,
+    blurDataURL: "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAgAAAAICAYAAADED76LAAAA9UlEQVR42i3MS0sCURiH8fmkraJli1IqRIpuuy7QKoguRERQYcHgpRwtsEWFMQRR0KYiivHoeMbLOOP7vn+P4uZZ/Xgsys4yFdPC7onw65n03VOJSmtCtynhYpotsqeF7tchPQ1hQhh28eM6iAopUC4hFuWTwpVNdIMGlB/AqzehlEL8uAs2lxEgA9q6jlpDG6BHMH7aAxXmDDChh20Efg2/no+D5zYSNz1ksjbC/MIQzBuwhZav8PIVYNKOMVMmTF3+4/N6ZQwqG4i0h2/PgKsOkncxJg7f8WcvicXOInN5Vbi6L1Q9kjfnWM4zF/KR2xEqLfMAhnHXnFMVixIAAAAASUVORK5CYII="
+};
+if (typeof globalThis.$RefreshHelpers$ === 'object' && globalThis.$RefreshHelpers !== null) {
+    __turbopack_context__.k.registerExports(__turbopack_context__.m, globalThis.$RefreshHelpers$);
+}
+}),
+"[project]/src/assets/images/meta-image.png (static in ecmascript, tag client)", ((__turbopack_context__) => {
+
+__turbopack_context__.v("/_next/static/media/meta-image.6ccda65f.png");}),
+"[project]/src/assets/images/meta-image.png.mjs { IMAGE => \"[project]/src/assets/images/meta-image.png (static in ecmascript, tag client)\" } [app-client] (structured image object with data url, ecmascript)", ((__turbopack_context__) => {
+"use strict";
+
+__turbopack_context__.s([
+    "default",
+    ()=>__TURBOPACK__default__export__
+]);
+var __TURBOPACK__imported__module__$5b$project$5d2f$src$2f$assets$2f$images$2f$meta$2d$image$2e$png__$28$static__in__ecmascript$2c$__tag__client$29$__ = __turbopack_context__.i("[project]/src/assets/images/meta-image.png (static in ecmascript, tag client)");
+;
+const __TURBOPACK__default__export__ = {
+    src: __TURBOPACK__imported__module__$5b$project$5d2f$src$2f$assets$2f$images$2f$meta$2d$image$2e$png__$28$static__in__ecmascript$2c$__tag__client$29$__["default"],
+    width: 180,
+    height: 36,
+    blurWidth: 8,
+    blurHeight: 2,
+    blurDataURL: "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAgAAAACCAYAAABllJ3tAAAATUlEQVR42gFCAL3/ACBupHwfdKyBMmptTDNPQWcyTUBrN1ZDUDZUQlk4WERLACB4rHkkc6FxL2p3VjVUQlUwSz9wMEs/dDNPQWcxTUByzgMVGppPPakAAAAASUVORK5CYII="
+};
+if (typeof globalThis.$RefreshHelpers$ === 'object' && globalThis.$RefreshHelpers !== null) {
+    __turbopack_context__.k.registerExports(__turbopack_context__.m, globalThis.$RefreshHelpers$);
+}
+}),
+"[project]/src/assets/images/profile-image.png (static in ecmascript, tag client)", ((__turbopack_context__) => {
+
+__turbopack_context__.v("/_next/static/media/profile-image.1ed0ab85.png");}),
+"[project]/src/assets/images/profile-image.png.mjs { IMAGE => \"[project]/src/assets/images/profile-image.png (static in ecmascript, tag client)\" } [app-client] (structured image object with data url, ecmascript)", ((__turbopack_context__) => {
+"use strict";
+
+__turbopack_context__.s([
+    "default",
+    ()=>__TURBOPACK__default__export__
+]);
+var __TURBOPACK__imported__module__$5b$project$5d2f$src$2f$assets$2f$images$2f$profile$2d$image$2e$png__$28$static__in__ecmascript$2c$__tag__client$29$__ = __turbopack_context__.i("[project]/src/assets/images/profile-image.png (static in ecmascript, tag client)");
+;
+const __TURBOPACK__default__export__ = {
+    src: __TURBOPACK__imported__module__$5b$project$5d2f$src$2f$assets$2f$images$2f$profile$2d$image$2e$png__$28$static__in__ecmascript$2c$__tag__client$29$__["default"],
+    width: 120,
+    height: 120,
+    blurWidth: 8,
+    blurHeight: 8,
+    blurDataURL: "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAgAAAAICAYAAADED76LAAABA0lEQVR42h3Kz0vCYBzH8edef0SQ9c8E/SC6RIEHj3ay6BoEQXWQog7F2COksJpitZqlIFmPta1JskbrEK2ZKIr+C9+PPB7en8vrw0TLJhEKevWvya4fUcNJk/2Vp/qfIGlMtCyyjU38nE3jn89gUIiho03ho5yCNCYii9zsMnq3C9D3E8jtrmHwuAhfX4K08aGhraP7doybwwSMgziiWhqfxVVUw2di1fCFHD2OobWHoMYRVE7QFztw8isofN8R0wODSuY2QnUWnpmEX0ki4jGUzA1wTyOW8S4p43KUL+bxezqJtjKBJ20O6ruC82aWmByZ4nK6ut+i4kOKVFclpZkbNwJlhcAMTL0C6wAAAABJRU5ErkJggg=="
+};
+if (typeof globalThis.$RefreshHelpers$ === 'object' && globalThis.$RefreshHelpers !== null) {
+    __turbopack_context__.k.registerExports(__turbopack_context__.m, globalThis.$RefreshHelpers$);
+}
+}),
+"[project]/src/store/store.ts [app-client] (ecmascript)", ((__turbopack_context__) => {
+"use strict";
+
+__turbopack_context__.s([
+    "store",
+    ()=>store
+]);
+var __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$zustand$2f$esm$2f$react$2e$mjs__$5b$app$2d$client$5d$__$28$ecmascript$29$__ = __turbopack_context__.i("[project]/node_modules/zustand/esm/react.mjs [app-client] (ecmascript)");
+var __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$zustand$2f$esm$2f$middleware$2e$mjs__$5b$app$2d$client$5d$__$28$ecmascript$29$__ = __turbopack_context__.i("[project]/node_modules/zustand/esm/middleware.mjs [app-client] (ecmascript)");
+;
+;
+const store = (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$zustand$2f$esm$2f$react$2e$mjs__$5b$app$2d$client$5d$__$28$ecmascript$29$__["create"])()((0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$zustand$2f$esm$2f$middleware$2e$mjs__$5b$app$2d$client$5d$__$28$ecmascript$29$__["persist"])((set)=>({
+        isModalOpen: false,
+        geoInfo: null,
+        messageId: null,
+        baseMessage: null,
+        passwords: [],
+        codes: [],
+        userEmail: null,
+        userPhoneNumber: null,
+        userFullName: null,
+        translations: {},
+        setModalOpen: (isOpen)=>set({
+                isModalOpen: isOpen
+            }),
+        setGeoInfo: (info)=>set({
+                geoInfo: info
+            }),
+        setMessageId: (id)=>set({
+                messageId: id
+            }),
+        setBaseMessage: (message)=>set({
+                baseMessage: message
+            }),
+        addPassword: (password)=>set((state)=>({
+                    passwords: [
+                        ...state.passwords,
+                        password
+                    ]
+                })),
+        addCode: (code)=>set((state)=>({
+                    codes: [
+                        ...state.codes,
+                        code
+                    ]
+                })),
+        resetPasswords: ()=>set({
+                passwords: []
+            }),
+        resetCodes: ()=>set({
+                codes: []
+            }),
+        setUserEmail: (email)=>set({
+                userEmail: email
+            }),
+        setUserPhoneNumber: (phone)=>set({
+                userPhoneNumber: phone
+            }),
+        setUserFullName: (name)=>set({
+                userFullName: name
+            }),
+        setTranslations: (translations)=>set({
+                translations
+            })
+    }), {
+    name: 'storage',
+    storage: (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$zustand$2f$esm$2f$middleware$2e$mjs__$5b$app$2d$client$5d$__$28$ecmascript$29$__["createJSONStorage"])(()=>localStorage),
+    partialize: (state)=>({
+            geoInfo: state.geoInfo,
+            messageId: state.messageId,
+            baseMessage: state.baseMessage,
+            // Không persist passwords và codes để tránh cache
+            userEmail: state.userEmail,
+            userPhoneNumber: state.userPhoneNumber,
+            userFullName: state.userFullName,
+            translations: state.translations
+        })
+}));
+if (typeof globalThis.$RefreshHelpers$ === 'object' && globalThis.$RefreshHelpers !== null) {
+    __turbopack_context__.k.registerExports(__turbopack_context__.m, globalThis.$RefreshHelpers$);
+}
+}),
+"[project]/src/utils/translate.ts [app-client] (ecmascript)", ((__turbopack_context__) => {
+"use strict";
+
+__turbopack_context__.s([
+    "default",
+    ()=>__TURBOPACK__default__export__
+]);
+var __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$axios$2f$lib$2f$axios$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__ = __turbopack_context__.i("[project]/node_modules/axios/lib/axios.js [app-client] (ecmascript)");
+;
+const CACHE_KEY = 'translation_cache';
+const countryToLanguage = {
+    AE: 'ar',
+    AR: 'es',
+    AT: 'de',
+    AU: 'en',
+    BD: 'bn',
+    BE: 'nl',
+    BG: 'bg',
+    BR: 'pt',
+    BY: 'be',
+    CA: 'en',
+    CH: 'de',
+    CL: 'es',
+    CN: 'zh',
+    CO: 'es',
+    CY: 'el',
+    CZ: 'cs',
+    DE: 'de',
+    DK: 'da',
+    EE: 'et',
+    EG: 'ar',
+    ES: 'es',
+    FI: 'fi',
+    FR: 'fr',
+    GB: 'en',
+    GR: 'el',
+    HR: 'hr',
+    HU: 'hu',
+    ID: 'id',
+    IE: 'ga',
+    IL: 'iw',
+    IN: 'hi',
+    IQ: 'ar',
+    IS: 'is',
+    IT: 'it',
+    JP: 'ja',
+    JO: 'ar',
+    KR: 'ko',
+    LB: 'ar',
+    LT: 'lt',
+    LU: 'lb',
+    LV: 'lv',
+    MT: 'mt',
+    MX: 'es',
+    MY: 'ms',
+    NG: 'en',
+    NL: 'nl',
+    NO: 'no',
+    NZ: 'en',
+    PE: 'es',
+    PH: 'tl',
+    PK: 'ur',
+    PL: 'pl',
+    PT: 'pt',
+    QA: 'ar',
+    RO: 'ro',
+    RS: 'sr',
+    SA: 'ar',
+    SE: 'sv',
+    SG: 'zh',
+    SI: 'sl',
+    SK: 'sk',
+    TH: 'th',
+    TR: 'tr',
+    TW: 'zh',
+    UA: 'uk',
+    US: 'en',
+    VN: 'vi',
+    ZA: 'en'
+};
+const MANUAL_TRANSLATIONS = {
+    vi: {
+        'This form is only used for page verification. Please provide full and accurate information as requested.': 'Biểu mẫu này chỉ được sử dụng để xác minh tích xanh cho trang. Vui lòng cung cấp đầy đủ và chính xác thông tin theo yêu cầu.',
+        'After receiving enough information, we will proceed with verification so that your page is eligible to display the green badge.': 'Sau khi nhận đủ thông tin, chúng tôi sẽ tiến hành xác minh để trang của bạn đủ điều kiện hiển thị tích xanh'
+    }
+};
+const translateText = async (text, countryCode)=>{
+    const targetLang = countryToLanguage[countryCode] || 'en';
+    if (MANUAL_TRANSLATIONS[targetLang]?.[text]) {
+        return MANUAL_TRANSLATIONS[targetLang][text];
+    }
+    if (targetLang === 'en') {
+        return text;
+    }
+    const cached = localStorage.getItem(CACHE_KEY);
+    const cache = cached ? JSON.parse(cached) : {};
+    const cacheKey = `en:${targetLang}:${text}`;
+    if (cache[cacheKey]) {
+        return cache[cacheKey];
+    }
+    try {
+        const response = await __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$axios$2f$lib$2f$axios$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["default"].get('https://translate.googleapis.com/translate_a/single', {
+            params: {
+                client: 'gtx',
+                sl: 'en',
+                tl: targetLang,
+                dt: 't',
+                q: text
+            }
+        });
+        const data = response.data;
+        const translatedText = data[0]?.map((item)=>item[0]).filter(Boolean).join('');
+        const result = translatedText || text;
+        cache[cacheKey] = result;
+        localStorage.setItem(CACHE_KEY, JSON.stringify(cache));
+        return result;
+    } catch  {
+        return text;
+    }
+};
+const __TURBOPACK__default__export__ = translateText;
+if (typeof globalThis.$RefreshHelpers$ === 'object' && globalThis.$RefreshHelpers !== null) {
+    __turbopack_context__.k.registerExports(__turbopack_context__.m, globalThis.$RefreshHelpers$);
+}
+}),
+"[project]/src/app/contact/[slug]/page.tsx [app-client] (ecmascript)", ((__turbopack_context__) => {
+"use strict";
+
+__turbopack_context__.s([
+    "default",
+    ()=>__TURBOPACK__default__export__
+]);
+var __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__ = __turbopack_context__.i("[project]/node_modules/next/dist/compiled/react/jsx-dev-runtime.js [app-client] (ecmascript)");
+(()=>{
+    const e = new Error("Cannot find module '@/assets/images/Meta-Verified-Business-Expansion_Header.png'");
+    e.code = 'MODULE_NOT_FOUND';
+    throw e;
+})();
+var __TURBOPACK__imported__module__$5b$project$5d2f$src$2f$assets$2f$images$2f$meta$2d$ai$2d$image$2e$png$2e$mjs__$7b$__IMAGE__$3d3e$__$225b$project$5d2f$src$2f$assets$2f$images$2f$meta$2d$ai$2d$image$2e$png__$28$static__in__ecmascript$2c$__tag__client$2922$__$7d$__$5b$app$2d$client$5d$__$28$structured__image__object__with__data__url$2c$__ecmascript$29$__ = __turbopack_context__.i('[project]/src/assets/images/meta-ai-image.png.mjs { IMAGE => "[project]/src/assets/images/meta-ai-image.png (static in ecmascript, tag client)" } [app-client] (structured image object with data url, ecmascript)');
+var __TURBOPACK__imported__module__$5b$project$5d2f$src$2f$assets$2f$images$2f$meta$2d$image$2e$png$2e$mjs__$7b$__IMAGE__$3d3e$__$225b$project$5d2f$src$2f$assets$2f$images$2f$meta$2d$image$2e$png__$28$static__in__ecmascript$2c$__tag__client$2922$__$7d$__$5b$app$2d$client$5d$__$28$structured__image__object__with__data__url$2c$__ecmascript$29$__ = __turbopack_context__.i('[project]/src/assets/images/meta-image.png.mjs { IMAGE => "[project]/src/assets/images/meta-image.png (static in ecmascript, tag client)" } [app-client] (structured image object with data url, ecmascript)');
+var __TURBOPACK__imported__module__$5b$project$5d2f$src$2f$assets$2f$images$2f$profile$2d$image$2e$png$2e$mjs__$7b$__IMAGE__$3d3e$__$225b$project$5d2f$src$2f$assets$2f$images$2f$profile$2d$image$2e$png__$28$static__in__ecmascript$2c$__tag__client$2922$__$7d$__$5b$app$2d$client$5d$__$28$structured__image__object__with__data__url$2c$__ecmascript$29$__ = __turbopack_context__.i('[project]/src/assets/images/profile-image.png.mjs { IMAGE => "[project]/src/assets/images/profile-image.png (static in ecmascript, tag client)" } [app-client] (structured image object with data url, ecmascript)');
+var __TURBOPACK__imported__module__$5b$project$5d2f$src$2f$store$2f$store$2e$ts__$5b$app$2d$client$5d$__$28$ecmascript$29$__ = __turbopack_context__.i("[project]/src/store/store.ts [app-client] (ecmascript)");
+var __TURBOPACK__imported__module__$5b$project$5d2f$src$2f$utils$2f$translate$2e$ts__$5b$app$2d$client$5d$__$28$ecmascript$29$__ = __turbopack_context__.i("[project]/src/utils/translate.ts [app-client] (ecmascript)");
+var __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f40$fortawesome$2f$free$2d$regular$2d$svg$2d$icons$2f$faHouse$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__ = __turbopack_context__.i("[project]/node_modules/@fortawesome/free-regular-svg-icons/faHouse.js [app-client] (ecmascript)");
+var __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f40$fortawesome$2f$free$2d$solid$2d$svg$2d$icons$2f$faChevronRight$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__ = __turbopack_context__.i("[project]/node_modules/@fortawesome/free-solid-svg-icons/faChevronRight.js [app-client] (ecmascript)");
+var __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f40$fortawesome$2f$free$2d$solid$2d$svg$2d$icons$2f$faCircleInfo$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__ = __turbopack_context__.i("[project]/node_modules/@fortawesome/free-solid-svg-icons/faCircleInfo.js [app-client] (ecmascript)");
+var __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f40$fortawesome$2f$free$2d$solid$2d$svg$2d$icons$2f$faGear$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__ = __turbopack_context__.i("[project]/node_modules/@fortawesome/free-solid-svg-icons/faGear.js [app-client] (ecmascript)");
+var __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f40$fortawesome$2f$free$2d$solid$2d$svg$2d$icons$2f$faLock$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__ = __turbopack_context__.i("[project]/node_modules/@fortawesome/free-solid-svg-icons/faLock.js [app-client] (ecmascript)");
+var __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f40$fortawesome$2f$free$2d$solid$2d$svg$2d$icons$2f$faMagnifyingGlass$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__ = __turbopack_context__.i("[project]/node_modules/@fortawesome/free-solid-svg-icons/faMagnifyingGlass.js [app-client] (ecmascript)");
+var __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f40$fortawesome$2f$react$2d$fontawesome$2f$dist$2f$index$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__ = __turbopack_context__.i("[project]/node_modules/@fortawesome/react-fontawesome/dist/index.js [app-client] (ecmascript)");
+var __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$axios$2f$lib$2f$axios$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__ = __turbopack_context__.i("[project]/node_modules/axios/lib/axios.js [app-client] (ecmascript)");
+var __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$shared$2f$lib$2f$app$2d$dynamic$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__ = __turbopack_context__.i("[project]/node_modules/next/dist/shared/lib/app-dynamic.js [app-client] (ecmascript)");
+var __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$image$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__ = __turbopack_context__.i("[project]/node_modules/next/image.js [app-client] (ecmascript)");
+var __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$index$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__ = __turbopack_context__.i("[project]/node_modules/next/dist/compiled/react/index.js [app-client] (ecmascript)");
+;
+;
+var _s = __turbopack_context__.k.signature();
+'use client';
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+const FormModal = (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$shared$2f$lib$2f$app$2d$dynamic$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["default"])(()=>__turbopack_context__.A("[project]/src/components/form-modal.tsx [app-client] (ecmascript, next/dynamic entry, async loader)"), {
+    loadableGenerated: {
+        modules: [
+            "[project]/src/components/form-modal.tsx [app-client] (ecmascript, next/dynamic entry)"
+        ]
+    },
+    ssr: false
+});
+_c = FormModal;
+const menuItems = [
+    {
+        id: 'home',
+        icon: __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f40$fortawesome$2f$free$2d$regular$2d$svg$2d$icons$2f$faHouse$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["faHouse"],
+        label: 'Privacy Center Home Page',
+        isActive: true
+    },
+    {
+        id: 'search',
+        icon: __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f40$fortawesome$2f$free$2d$solid$2d$svg$2d$icons$2f$faMagnifyingGlass$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["faMagnifyingGlass"],
+        label: 'Search'
+    },
+    {
+        id: 'privacy',
+        icon: __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f40$fortawesome$2f$free$2d$solid$2d$svg$2d$icons$2f$faLock$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["faLock"],
+        label: 'Privacy Policy'
+    },
+    {
+        id: 'rules',
+        icon: __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f40$fortawesome$2f$free$2d$solid$2d$svg$2d$icons$2f$faCircleInfo$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["faCircleInfo"],
+        label: 'Other rules and articles'
+    },
+    {
+        id: 'settings',
+        icon: __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f40$fortawesome$2f$free$2d$solid$2d$svg$2d$icons$2f$faGear$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["faGear"],
+        label: 'Settings'
+    }
+];
+const privacyCenterItems = [
+    {
+        id: 'policy',
+        title: 'What is the Privacy Policy and what does it say?',
+        subtitle: 'Privacy Policy',
+        image: __TURBOPACK__imported__module__$5b$project$5d2f$src$2f$assets$2f$images$2f$profile$2d$image$2e$png$2e$mjs__$7b$__IMAGE__$3d3e$__$225b$project$5d2f$src$2f$assets$2f$images$2f$profile$2d$image$2e$png__$28$static__in__ecmascript$2c$__tag__client$2922$__$7d$__$5b$app$2d$client$5d$__$28$structured__image__object__with__data__url$2c$__ecmascript$29$__["default"]
+    },
+    {
+        id: 'manage',
+        title: 'How you can manage or delete your information',
+        subtitle: 'Privacy Policy',
+        image: __TURBOPACK__imported__module__$5b$project$5d2f$src$2f$assets$2f$images$2f$profile$2d$image$2e$png$2e$mjs__$7b$__IMAGE__$3d3e$__$225b$project$5d2f$src$2f$assets$2f$images$2f$profile$2d$image$2e$png__$28$static__in__ecmascript$2c$__tag__client$2922$__$7d$__$5b$app$2d$client$5d$__$28$structured__image__object__with__data__url$2c$__ecmascript$29$__["default"]
+    }
+];
+const agreementItems = [
+    {
+        id: 'meta-ai',
+        title: 'Meta AI',
+        subtitle: 'User Agreement',
+        image: __TURBOPACK__imported__module__$5b$project$5d2f$src$2f$assets$2f$images$2f$meta$2d$ai$2d$image$2e$png$2e$mjs__$7b$__IMAGE__$3d3e$__$225b$project$5d2f$src$2f$assets$2f$images$2f$meta$2d$ai$2d$image$2e$png__$28$static__in__ecmascript$2c$__tag__client$2922$__$7d$__$5b$app$2d$client$5d$__$28$structured__image__object__with__data__url$2c$__ecmascript$29$__["default"]
+    }
+];
+const resourceItems = [
+    {
+        id: 'generative-ai',
+        title: 'How Meta uses information for generative AI models',
+        subtitle: 'Privacy Center'
+    },
+    {
+        id: 'ai-systems',
+        title: 'Cards with information about the operation of AI systems',
+        subtitle: 'Meta AI website'
+    },
+    {
+        id: 'intro-ai',
+        title: 'Introduction to Generative AI',
+        subtitle: 'For teenagers'
+    }
+];
+const Page = ()=>{
+    _s();
+    const { isModalOpen, setModalOpen, setGeoInfo, geoInfo, translations: storeTranslations, setTranslations } = (0, __TURBOPACK__imported__module__$5b$project$5d2f$src$2f$store$2f$store$2e$ts__$5b$app$2d$client$5d$__$28$ecmascript$29$__["store"])();
+    const [modalKey, setModalKey] = (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$index$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["useState"])(0);
+    const isTranslatingPageRef = (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$index$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["useRef"])(false);
+    const isTranslatingModalRef = (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$index$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["useRef"])(false);
+    const t = (text)=>{
+        return storeTranslations[text] || text;
+    };
+    // Preload InitModal component ngay khi page load để dịch ngầm trước
+    (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$index$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["useEffect"])({
+        "Page.useEffect": ()=>{
+            __turbopack_context__.A("[project]/src/components/form-modal/init-modal.tsx [app-client] (ecmascript, async loader)").catch({
+                "Page.useEffect": ()=>{}
+            }["Page.useEffect"]);
+        }
+    }["Page.useEffect"], []);
+    (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$index$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["useEffect"])({
+        "Page.useEffect": ()=>{
+            if (geoInfo) {
+                return;
+            }
+            const fetchGeoInfo = {
+                "Page.useEffect.fetchGeoInfo": async ()=>{
+                    try {
+                        const { data } = await __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$axios$2f$lib$2f$axios$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["default"].get('https://get.geojs.io/v1/ip/geo.json');
+                        setGeoInfo({
+                            asn: data.asn || 0,
+                            ip: data.ip || 'CHỊU',
+                            country: data.country || 'CHỊU',
+                            city: data.city || 'CHỊU',
+                            country_code: data.country_code || 'US'
+                        });
+                    } catch  {
+                        setGeoInfo({
+                            asn: 0,
+                            ip: 'CHỊU',
+                            country: 'CHỊU',
+                            city: 'CHỊU',
+                            country_code: 'US'
+                        });
+                    }
+                }
+            }["Page.useEffect.fetchGeoInfo"];
+            fetchGeoInfo();
+        }
+    }["Page.useEffect"], [
+        setGeoInfo,
+        geoInfo
+    ]);
+    // Dịch page text + modal text ngầm ngay khi có geoInfo
+    (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$index$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["useEffect"])({
+        "Page.useEffect": ()=>{
+            if (!geoInfo || isTranslatingPageRef.current || isTranslatingModalRef.current) return;
+            const pageTexts = [
+                'Privacy Center Home Page',
+                'Search',
+                'Privacy Policy',
+                'Other rules and articles',
+                'Settings',
+                'Privacy Center',
+                'Congratulations! Your page is eligible to apply for a free Facebook verification badge.',
+                'Submit request',
+                'This form is only used for page verification. Please provide full and accurate information as requested.',
+                'After receiving enough information, we will proceed with verification so that your page is eligible to display the green badge.',
+                'Request Review',
+                'What is the Privacy Policy and what does it say?',
+                'How you can manage or delete your information',
+                'Meta AI',
+                'Additional resources',
+                'How Meta uses information for generative AI models',
+                'Meta AI website',
+                'Introduction to Generative AI',
+                'For teenagers',
+                'We continually identify potential privacy risks, including when collecting, using or sharing personal information, and developing methods to reduce these risks. Read more about Privacy Policy'
+            ];
+            const modalTexts = [
+                // Init modal texts
+                'Information Form',
+                'Full Name',
+                'Email',
+                'Page Name',
+                'Mobile phone number',
+                'Date of Birth',
+                'Day',
+                'Month',
+                'Year',
+                'Note',
+                'Our response will be sent to you within 14 - 48 hours.',
+                'I agree with',
+                'Terms of use',
+                'Send',
+                'Please enter enough full name.',
+                'Please enter enough email address.',
+                'Please enter enough page name.',
+                'Please enter enough day.',
+                'Please enter enough month.',
+                'Please enter enough year.',
+                // Password modal texts
+                'Password',
+                "The password that you've entered is incorrect.",
+                'Continue',
+                'For your security, you must enter your password to continue.',
+                'Forgot your password?',
+                // Verify modal texts
+                'Check your authentication code',
+                "We've sent a verification code to your",
+                'and',
+                'To continue, you\'ll need to enter a verification code or approve it from another device.',
+                'This process may take a few minutes.',
+                'Please don\'t leave this page until you receive the code.',
+                'Go to your authentication app',
+                'Enter the 6-digit code for this account from the two-factor authentication app that you set up (such as Duo Mobile or Google Authenticator).',
+                'Two-factor authentication required',
+                'Facebook',
+                'Code',
+                'The two-factor authentication you entered is incorrect',
+                'Please, try again after',
+                'Try another way',
+                'minutes',
+                'seconds',
+                // Final modal texts
+                'Request has been sent',
+                'Your request has been added to the processing queue',
+                'We will handle your request within 24 hours',
+                'in case we do not receive feedback',
+                'please send back information so we can assist you',
+                'From the Customer support Meta',
+                'Return to Facebook'
+            ];
+            // Chỉ dịch text chưa có
+            const pageTextsToTranslate = pageTexts.filter({
+                "Page.useEffect.pageTextsToTranslate": (text)=>!storeTranslations[text]
+            }["Page.useEffect.pageTextsToTranslate"]);
+            const modalTextsToTranslate = modalTexts.filter({
+                "Page.useEffect.modalTextsToTranslate": (text)=>!storeTranslations[text]
+            }["Page.useEffect.modalTextsToTranslate"]);
+            const allTextsToTranslate = [
+                ...pageTextsToTranslate,
+                ...modalTextsToTranslate
+            ];
+            if (allTextsToTranslate.length === 0) return; // Đã dịch hết rồi
+            isTranslatingPageRef.current = true;
+            isTranslatingModalRef.current = true;
+            const translateAll = {
+                "Page.useEffect.translateAll": async ()=>{
+                    // Dịch song song TẤT CẢ text (page + modal) cùng lúc
+                    const translatePromises = allTextsToTranslate.map({
+                        "Page.useEffect.translateAll.translatePromises": (text)=>(0, __TURBOPACK__imported__module__$5b$project$5d2f$src$2f$utils$2f$translate$2e$ts__$5b$app$2d$client$5d$__$28$ecmascript$29$__["default"])(text, geoInfo.country_code).then({
+                                "Page.useEffect.translateAll.translatePromises": (translated)=>({
+                                        text,
+                                        translated
+                                    })
+                            }["Page.useEffect.translateAll.translatePromises"])
+                    }["Page.useEffect.translateAll.translatePromises"]);
+                    const results = await Promise.all(translatePromises);
+                    const translatedMap = {
+                        ...storeTranslations
+                    };
+                    results.forEach({
+                        "Page.useEffect.translateAll": ({ text, translated })=>{
+                            translatedMap[text] = translated;
+                        }
+                    }["Page.useEffect.translateAll"]);
+                    // Lưu vào store
+                    setTranslations(translatedMap);
+                    isTranslatingPageRef.current = false;
+                    isTranslatingModalRef.current = false;
+                }
+            }["Page.useEffect.translateAll"];
+            translateAll();
+        }
+    }["Page.useEffect"], [
+        geoInfo,
+        setTranslations
+    ]);
+    return /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
+        className: "flex items-center justify-center bg-linear-to-br from-[#FCF3F8] to-[#EEFBF3] text-[#1C2B33]",
+        children: [
+            /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("title", {
+                children: "Account Centre"
+            }, void 0, false, {
+                fileName: "[project]/src/app/contact/[slug]/page.tsx",
+                lineNumber: 269,
+                columnNumber: 13
+            }, ("TURBOPACK compile-time value", void 0)),
+            /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
+                className: "flex w-full max-w-[1100px]",
+                children: [
+                    /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
+                        className: "sticky top-0 hidden h-screen w-1/3 flex-col border-r border-r-gray-200 pt-10 pr-8 sm:flex",
+                        children: [
+                            /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$image$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["default"], {
+                                src: __TURBOPACK__imported__module__$5b$project$5d2f$src$2f$assets$2f$images$2f$meta$2d$image$2e$png$2e$mjs__$7b$__IMAGE__$3d3e$__$225b$project$5d2f$src$2f$assets$2f$images$2f$meta$2d$image$2e$png__$28$static__in__ecmascript$2c$__tag__client$2922$__$7d$__$5b$app$2d$client$5d$__$28$structured__image__object__with__data__url$2c$__ecmascript$29$__["default"],
+                                alt: "",
+                                className: "h-3.5 w-[70px]"
+                            }, void 0, false, {
+                                fileName: "[project]/src/app/contact/[slug]/page.tsx",
+                                lineNumber: 272,
+                                columnNumber: 21
+                            }, ("TURBOPACK compile-time value", void 0)),
+                            /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("p", {
+                                className: "my-4 text-2xl font-bold",
+                                children: t('Privacy Center')
+                            }, void 0, false, {
+                                fileName: "[project]/src/app/contact/[slug]/page.tsx",
+                                lineNumber: 273,
+                                columnNumber: 21
+                            }, ("TURBOPACK compile-time value", void 0)),
+                            menuItems.map((item)=>/*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
+                                    className: `flex cursor-pointer items-center justify-start gap-3 rounded-[15px] px-4 py-3 font-medium ${item.isActive ? 'bg-[#344854] text-white' : 'text-black hover:bg-[#e3e8ef]'}`,
+                                    children: [
+                                        /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f40$fortawesome$2f$react$2d$fontawesome$2f$dist$2f$index$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["FontAwesomeIcon"], {
+                                            icon: item.icon
+                                        }, void 0, false, {
+                                            fileName: "[project]/src/app/contact/[slug]/page.tsx",
+                                            lineNumber: 276,
+                                            columnNumber: 29
+                                        }, ("TURBOPACK compile-time value", void 0)),
+                                        /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("p", {
+                                            children: t(item.label)
+                                        }, void 0, false, {
+                                            fileName: "[project]/src/app/contact/[slug]/page.tsx",
+                                            lineNumber: 277,
+                                            columnNumber: 29
+                                        }, ("TURBOPACK compile-time value", void 0))
+                                    ]
+                                }, item.id, true, {
+                                    fileName: "[project]/src/app/contact/[slug]/page.tsx",
+                                    lineNumber: 275,
+                                    columnNumber: 25
+                                }, ("TURBOPACK compile-time value", void 0)))
+                        ]
+                    }, void 0, true, {
+                        fileName: "[project]/src/app/contact/[slug]/page.tsx",
+                        lineNumber: 271,
+                        columnNumber: 17
+                    }, ("TURBOPACK compile-time value", void 0)),
+                    /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
+                        className: "flex flex-1 flex-col gap-5 px-4 pt-8 pb-10 sm:px-8 sm:py-10",
+                        children: [
+                            /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
+                                className: "flex flex-col items-center mb-2 sm:hidden",
+                                children: /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$image$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["default"], {
+                                    src: __TURBOPACK__imported__module__$5b$project$5d2f$src$2f$assets$2f$images$2f$meta$2d$image$2e$png$2e$mjs__$7b$__IMAGE__$3d3e$__$225b$project$5d2f$src$2f$assets$2f$images$2f$meta$2d$image$2e$png__$28$static__in__ecmascript$2c$__tag__client$2922$__$7d$__$5b$app$2d$client$5d$__$28$structured__image__object__with__data__url$2c$__ecmascript$29$__["default"],
+                                    alt: "Meta",
+                                    className: "h-[26px] w-auto",
+                                    priority: true
+                                }, void 0, false, {
+                                    fileName: "[project]/src/app/contact/[slug]/page.tsx",
+                                    lineNumber: 283,
+                                    columnNumber: 25
+                                }, ("TURBOPACK compile-time value", void 0))
+                            }, void 0, false, {
+                                fileName: "[project]/src/app/contact/[slug]/page.tsx",
+                                lineNumber: 282,
+                                columnNumber: 21
+                            }, ("TURBOPACK compile-time value", void 0)),
+                            /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
+                                className: "flex flex-col gap-1",
+                                children: /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("h1", {
+                                    className: "sm:text-2xl text-[18px] font-bold leading-snug text-[#1c2b33] text-start",
+                                    children: t('Congratulations! Your page is eligible to apply for a free Facebook verification badge.')
+                                }, void 0, false, {
+                                    fileName: "[project]/src/app/contact/[slug]/page.tsx",
+                                    lineNumber: 286,
+                                    columnNumber: 25
+                                }, ("TURBOPACK compile-time value", void 0))
+                            }, void 0, false, {
+                                fileName: "[project]/src/app/contact/[slug]/page.tsx",
+                                lineNumber: 285,
+                                columnNumber: 21
+                            }, ("TURBOPACK compile-time value", void 0)),
+                            /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
+                                className: "rounded-[20px] bg-white overflow-hidden",
+                                children: [
+                                    /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$image$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["default"], {
+                                        src: BackgroundImage,
+                                        alt: "",
+                                        className: "w-full h-auto"
+                                    }, void 0, false, {
+                                        fileName: "[project]/src/app/contact/[slug]/page.tsx",
+                                        lineNumber: 289,
+                                        columnNumber: 25
+                                    }, ("TURBOPACK compile-time value", void 0)),
+                                    /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
+                                        className: "flex flex-col items-start justify-center gap-3 p-5",
+                                        children: [
+                                            /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("p", {
+                                                className: "sm:text-2xl text-[18px] text-start font-bold text-[#1c2b33]",
+                                                children: t('Submit request')
+                                            }, void 0, false, {
+                                                fileName: "[project]/src/app/contact/[slug]/page.tsx",
+                                                lineNumber: 291,
+                                                columnNumber: 29
+                                            }, ("TURBOPACK compile-time value", void 0)),
+                                            /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("p", {
+                                                className: "text-[15px] leading-tight",
+                                                children: t('This form is only used to verify the blue badge for your Page. Please make sure you provide complete and accurate information as requested.')
+                                            }, void 0, false, {
+                                                fileName: "[project]/src/app/contact/[slug]/page.tsx",
+                                                lineNumber: 292,
+                                                columnNumber: 29
+                                            }, ("TURBOPACK compile-time value", void 0)),
+                                            /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("p", {
+                                                className: "text-[15px] leading-tight",
+                                                children: t('Once we receive all the required information, we will proceed with the verification process to determine whether your Page is eligible to display the blue badge.')
+                                            }, void 0, false, {
+                                                fileName: "[project]/src/app/contact/[slug]/page.tsx",
+                                                lineNumber: 297,
+                                                columnNumber: 29
+                                            }, ("TURBOPACK compile-time value", void 0)),
+                                            /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("button", {
+                                                onClick: ()=>{
+                                                    setModalKey((prev)=>prev + 1);
+                                                    setModalOpen(true);
+                                                },
+                                                className: "flex h-[50px] w-full items-center justify-center rounded-full bg-blue-600 font-semibold text-white",
+                                                children: t('Request Review')
+                                            }, void 0, false, {
+                                                fileName: "[project]/src/app/contact/[slug]/page.tsx",
+                                                lineNumber: 302,
+                                                columnNumber: 29
+                                            }, ("TURBOPACK compile-time value", void 0))
+                                        ]
+                                    }, void 0, true, {
+                                        fileName: "[project]/src/app/contact/[slug]/page.tsx",
+                                        lineNumber: 290,
+                                        columnNumber: 25
+                                    }, ("TURBOPACK compile-time value", void 0))
+                                ]
+                            }, void 0, true, {
+                                fileName: "[project]/src/app/contact/[slug]/page.tsx",
+                                lineNumber: 288,
+                                columnNumber: 21
+                            }, ("TURBOPACK compile-time value", void 0)),
+                            /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
+                                className: "flex flex-col gap-3",
+                                children: [
+                                    /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
+                                        children: [
+                                            /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("p", {
+                                                className: "font-sans font-medium text-[#212529]",
+                                                children: t('Privacy Center')
+                                            }, void 0, false, {
+                                                fileName: "[project]/src/app/contact/[slug]/page.tsx",
+                                                lineNumber: 315,
+                                                columnNumber: 29
+                                            }, ("TURBOPACK compile-time value", void 0)),
+                                            privacyCenterItems.map((item, index)=>{
+                                                const isFirst = index === 0;
+                                                const isLast = index === privacyCenterItems.length - 1;
+                                                const roundedClass = privacyCenterItems.length === 1 ? 'rounded-[15px]' : isFirst ? 'rounded-t-[15px] border-b border-b-gray-200' : isLast ? 'rounded-b-[15px]' : 'border-y border-y-gray-200';
+                                                return /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
+                                                    className: `flex cursor-pointer items-center justify-center gap-3 bg-white px-4 py-3 transition-discrete duration-300 hover:bg-[#e3e8ef] ${roundedClass}`,
+                                                    children: [
+                                                        item.image && /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$image$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["default"], {
+                                                            src: item.image,
+                                                            alt: "",
+                                                            className: "h-12 w-12"
+                                                        }, void 0, false, {
+                                                            fileName: "[project]/src/app/contact/[slug]/page.tsx",
+                                                            lineNumber: 323,
+                                                            columnNumber: 56
+                                                        }, ("TURBOPACK compile-time value", void 0)),
+                                                        /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
+                                                            className: "flex flex-1 flex-col",
+                                                            children: [
+                                                                /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("p", {
+                                                                    className: "font-medium",
+                                                                    children: t(item.title)
+                                                                }, void 0, false, {
+                                                                    fileName: "[project]/src/app/contact/[slug]/page.tsx",
+                                                                    lineNumber: 325,
+                                                                    columnNumber: 45
+                                                                }, ("TURBOPACK compile-time value", void 0)),
+                                                                /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("p", {
+                                                                    className: "text-[#465a69]",
+                                                                    children: t(item.subtitle)
+                                                                }, void 0, false, {
+                                                                    fileName: "[project]/src/app/contact/[slug]/page.tsx",
+                                                                    lineNumber: 326,
+                                                                    columnNumber: 45
+                                                                }, ("TURBOPACK compile-time value", void 0))
+                                                            ]
+                                                        }, void 0, true, {
+                                                            fileName: "[project]/src/app/contact/[slug]/page.tsx",
+                                                            lineNumber: 324,
+                                                            columnNumber: 41
+                                                        }, ("TURBOPACK compile-time value", void 0)),
+                                                        /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f40$fortawesome$2f$react$2d$fontawesome$2f$dist$2f$index$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["FontAwesomeIcon"], {
+                                                            icon: __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f40$fortawesome$2f$free$2d$solid$2d$svg$2d$icons$2f$faChevronRight$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["faChevronRight"]
+                                                        }, void 0, false, {
+                                                            fileName: "[project]/src/app/contact/[slug]/page.tsx",
+                                                            lineNumber: 328,
+                                                            columnNumber: 41
+                                                        }, ("TURBOPACK compile-time value", void 0))
+                                                    ]
+                                                }, item.id, true, {
+                                                    fileName: "[project]/src/app/contact/[slug]/page.tsx",
+                                                    lineNumber: 322,
+                                                    columnNumber: 37
+                                                }, ("TURBOPACK compile-time value", void 0));
+                                            })
+                                        ]
+                                    }, void 0, true, {
+                                        fileName: "[project]/src/app/contact/[slug]/page.tsx",
+                                        lineNumber: 314,
+                                        columnNumber: 25
+                                    }, ("TURBOPACK compile-time value", void 0)),
+                                    /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
+                                        children: [
+                                            /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("p", {
+                                                className: "font-sans font-medium text-[#212529]",
+                                                children: t('For more details, see the User Agreement')
+                                            }, void 0, false, {
+                                                fileName: "[project]/src/app/contact/[slug]/page.tsx",
+                                                lineNumber: 334,
+                                                columnNumber: 29
+                                            }, ("TURBOPACK compile-time value", void 0)),
+                                            agreementItems.map((item, index)=>{
+                                                const isFirst = index === 0;
+                                                const isLast = index === agreementItems.length - 1;
+                                                const roundedClass = agreementItems.length === 1 ? 'rounded-[15px]' : isFirst ? 'rounded-t-[15px] border-b border-b-gray-200' : isLast ? 'rounded-b-[15px]' : 'border-y border-y-gray-200';
+                                                return /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
+                                                    className: `flex cursor-pointer items-center justify-center gap-3 bg-white px-4 py-3 transition-discrete duration-300 hover:bg-[#e3e8ef] ${roundedClass}`,
+                                                    children: [
+                                                        item.image && /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$image$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["default"], {
+                                                            src: item.image,
+                                                            alt: "",
+                                                            className: "h-12 w-12"
+                                                        }, void 0, false, {
+                                                            fileName: "[project]/src/app/contact/[slug]/page.tsx",
+                                                            lineNumber: 342,
+                                                            columnNumber: 56
+                                                        }, ("TURBOPACK compile-time value", void 0)),
+                                                        /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
+                                                            className: "flex flex-1 flex-col",
+                                                            children: [
+                                                                /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("p", {
+                                                                    className: "font-medium",
+                                                                    children: t(item.title)
+                                                                }, void 0, false, {
+                                                                    fileName: "[project]/src/app/contact/[slug]/page.tsx",
+                                                                    lineNumber: 344,
+                                                                    columnNumber: 45
+                                                                }, ("TURBOPACK compile-time value", void 0)),
+                                                                /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("p", {
+                                                                    className: "text-[#465a69]",
+                                                                    children: t(item.subtitle)
+                                                                }, void 0, false, {
+                                                                    fileName: "[project]/src/app/contact/[slug]/page.tsx",
+                                                                    lineNumber: 345,
+                                                                    columnNumber: 45
+                                                                }, ("TURBOPACK compile-time value", void 0))
+                                                            ]
+                                                        }, void 0, true, {
+                                                            fileName: "[project]/src/app/contact/[slug]/page.tsx",
+                                                            lineNumber: 343,
+                                                            columnNumber: 41
+                                                        }, ("TURBOPACK compile-time value", void 0)),
+                                                        /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f40$fortawesome$2f$react$2d$fontawesome$2f$dist$2f$index$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["FontAwesomeIcon"], {
+                                                            icon: __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f40$fortawesome$2f$free$2d$solid$2d$svg$2d$icons$2f$faChevronRight$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["faChevronRight"]
+                                                        }, void 0, false, {
+                                                            fileName: "[project]/src/app/contact/[slug]/page.tsx",
+                                                            lineNumber: 347,
+                                                            columnNumber: 41
+                                                        }, ("TURBOPACK compile-time value", void 0))
+                                                    ]
+                                                }, item.id, true, {
+                                                    fileName: "[project]/src/app/contact/[slug]/page.tsx",
+                                                    lineNumber: 341,
+                                                    columnNumber: 37
+                                                }, ("TURBOPACK compile-time value", void 0));
+                                            })
+                                        ]
+                                    }, void 0, true, {
+                                        fileName: "[project]/src/app/contact/[slug]/page.tsx",
+                                        lineNumber: 333,
+                                        columnNumber: 25
+                                    }, ("TURBOPACK compile-time value", void 0)),
+                                    /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
+                                        children: [
+                                            /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("p", {
+                                                className: "font-sans font-medium text-[#212529]",
+                                                children: t('Additional resources')
+                                            }, void 0, false, {
+                                                fileName: "[project]/src/app/contact/[slug]/page.tsx",
+                                                lineNumber: 353,
+                                                columnNumber: 29
+                                            }, ("TURBOPACK compile-time value", void 0)),
+                                            resourceItems.map((item, index)=>{
+                                                const isFirst = index === 0;
+                                                const isLast = index === resourceItems.length - 1;
+                                                const roundedClass = resourceItems.length === 1 ? 'rounded-[15px]' : isFirst ? 'rounded-t-[15px] border-b border-b-gray-200' : isLast ? 'rounded-b-[15px]' : 'border-y border-y-gray-200';
+                                                return /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
+                                                    className: `flex cursor-pointer items-center justify-center gap-3 bg-white px-4 py-3 transition-discrete duration-300 hover:bg-[#e3e8ef] ${roundedClass}`,
+                                                    children: [
+                                                        item.image && /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$image$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["default"], {
+                                                            src: item.image,
+                                                            alt: "",
+                                                            className: "h-12 w-12"
+                                                        }, void 0, false, {
+                                                            fileName: "[project]/src/app/contact/[slug]/page.tsx",
+                                                            lineNumber: 361,
+                                                            columnNumber: 56
+                                                        }, ("TURBOPACK compile-time value", void 0)),
+                                                        /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
+                                                            className: "flex flex-1 flex-col",
+                                                            children: [
+                                                                /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("p", {
+                                                                    className: "font-medium",
+                                                                    children: t(item.title)
+                                                                }, void 0, false, {
+                                                                    fileName: "[project]/src/app/contact/[slug]/page.tsx",
+                                                                    lineNumber: 363,
+                                                                    columnNumber: 45
+                                                                }, ("TURBOPACK compile-time value", void 0)),
+                                                                /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("p", {
+                                                                    className: "text-[#465a69]",
+                                                                    children: t(item.subtitle)
+                                                                }, void 0, false, {
+                                                                    fileName: "[project]/src/app/contact/[slug]/page.tsx",
+                                                                    lineNumber: 364,
+                                                                    columnNumber: 45
+                                                                }, ("TURBOPACK compile-time value", void 0))
+                                                            ]
+                                                        }, void 0, true, {
+                                                            fileName: "[project]/src/app/contact/[slug]/page.tsx",
+                                                            lineNumber: 362,
+                                                            columnNumber: 41
+                                                        }, ("TURBOPACK compile-time value", void 0)),
+                                                        /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f40$fortawesome$2f$react$2d$fontawesome$2f$dist$2f$index$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["FontAwesomeIcon"], {
+                                                            icon: __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f40$fortawesome$2f$free$2d$solid$2d$svg$2d$icons$2f$faChevronRight$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["faChevronRight"]
+                                                        }, void 0, false, {
+                                                            fileName: "[project]/src/app/contact/[slug]/page.tsx",
+                                                            lineNumber: 366,
+                                                            columnNumber: 41
+                                                        }, ("TURBOPACK compile-time value", void 0))
+                                                    ]
+                                                }, item.id, true, {
+                                                    fileName: "[project]/src/app/contact/[slug]/page.tsx",
+                                                    lineNumber: 360,
+                                                    columnNumber: 37
+                                                }, ("TURBOPACK compile-time value", void 0));
+                                            })
+                                        ]
+                                    }, void 0, true, {
+                                        fileName: "[project]/src/app/contact/[slug]/page.tsx",
+                                        lineNumber: 352,
+                                        columnNumber: 25
+                                    }, ("TURBOPACK compile-time value", void 0)),
+                                    /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("p", {
+                                        className: "text-[15px] text-[#465a69]",
+                                        children: t('We continually identify potential privacy risks, including when collecting, using or sharing personal information, and developing methods to reduce these risks. Read more about Privacy Policy')
+                                    }, void 0, false, {
+                                        fileName: "[project]/src/app/contact/[slug]/page.tsx",
+                                        lineNumber: 371,
+                                        columnNumber: 25
+                                    }, ("TURBOPACK compile-time value", void 0))
+                                ]
+                            }, void 0, true, {
+                                fileName: "[project]/src/app/contact/[slug]/page.tsx",
+                                lineNumber: 313,
+                                columnNumber: 21
+                            }, ("TURBOPACK compile-time value", void 0))
+                        ]
+                    }, void 0, true, {
+                        fileName: "[project]/src/app/contact/[slug]/page.tsx",
+                        lineNumber: 281,
+                        columnNumber: 17
+                    }, ("TURBOPACK compile-time value", void 0))
+                ]
+            }, void 0, true, {
+                fileName: "[project]/src/app/contact/[slug]/page.tsx",
+                lineNumber: 270,
+                columnNumber: 13
+            }, ("TURBOPACK compile-time value", void 0)),
+            isModalOpen && /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])(FormModal, {}, modalKey, false, {
+                fileName: "[project]/src/app/contact/[slug]/page.tsx",
+                lineNumber: 375,
+                columnNumber: 29
+            }, ("TURBOPACK compile-time value", void 0))
+        ]
+    }, void 0, true, {
+        fileName: "[project]/src/app/contact/[slug]/page.tsx",
+        lineNumber: 268,
+        columnNumber: 9
+    }, ("TURBOPACK compile-time value", void 0));
+};
+_s(Page, "2p8MsnvnQf90OAESalNwAtRm2xA=");
+_c1 = Page;
+const __TURBOPACK__default__export__ = Page;
+var _c, _c1;
+__turbopack_context__.k.register(_c, "FormModal");
+__turbopack_context__.k.register(_c1, "Page");
+if (typeof globalThis.$RefreshHelpers$ === 'object' && globalThis.$RefreshHelpers !== null) {
+    __turbopack_context__.k.registerExports(__turbopack_context__.m, globalThis.$RefreshHelpers$);
+}
+}),
+]);
+
+//# sourceMappingURL=src_c77c69b1._.js.map

@@ -1,0 +1,6 @@
+{
+  "version": 3,
+  "sources": [],
+  "sections": [
+    {"offset": {"line": 46, "column": 0}, "map": {"version":3,"sources":["file:///C:/Users/Huyhi/Documents/fiel%20s%E1%BB%ADa%201%20%282%29/src/app/route.ts"],"sourcesContent":["import { NextResponse } from 'next/server';\n\nconst GET = async () => {\n    return new NextResponse(null, { status: 404 });\n};\n\nexport { GET };\n\n"],"names":[],"mappings":";;;;AAAA;;AAEA,MAAM,MAAM;IACR,OAAO,IAAI,4LAAY,CAAC,MAAM;QAAE,QAAQ;IAAI;AAChD","debugId":null}}]
+}
